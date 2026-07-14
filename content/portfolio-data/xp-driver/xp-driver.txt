@@ -1,0 +1,3 @@
+Link: https://play.google.com/store/apps/details?id=com.xpdriver&hl=en&gl=US
+Description:
+XP Driver is a food and grocery delivery app for delivery boys who can take orders and delivers to customers at their door steps. I had worked as an Android Application developer. I had implement updated Android libraries i.e jetpack, MVVM and other things. This is a Driver side Application where Driver will easily accept the orders and deliver to their door steps.

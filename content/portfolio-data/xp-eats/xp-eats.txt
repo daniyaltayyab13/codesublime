@@ -1,0 +1,11 @@
+Link: https://play.google.com/store/apps/details?id=com.xpeats&hl=en&gl=US
+Description:
+Your favorite restaurants, groceries delivered. You’ve got things to do! We’ve got options!
+
+ORDERING IS EASY
+Support your local restaurants and grocery stores by ordering the food you enjoy, delivered straight to your door.
+
+ORDER SHARE & EARN
+Share our app with others and earn cash each time your friends make a purchase. XP Eats, sharing is caring!
+
+XP Eats is a food and grocery delivery app. I had worked as an Android Application developer. I had implement updated Android libraries i.e jetpack, MVVM and other things. This is a user side Application where user will easily purchase their daily routine groceries and food.
